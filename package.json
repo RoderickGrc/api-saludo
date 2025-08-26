@@ -1,0 +1,16 @@
+{
+  "name": "api-saludo",
+  "version": "1.0.0",
+  "description": "Simple Express.js server for educational purposes",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2",
+    "axios": "^1.7.2"
+  }
+}
